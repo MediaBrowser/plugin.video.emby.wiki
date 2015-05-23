@@ -26,6 +26,6 @@ Below is a description of the function of each setting for the Emby for Kodi add
 * Enable Netflix style next up notification: 
 
 ### Advanced
-* Log Level: None|Info|Debug Turn on Emby for Kodi diagnostics. Use this to provide us with debug logs. Refer to: http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/
+* Log Level: None|Info|Debug Turn on Emby for Kodi diagnostics. Use this to provide us with debug logs. Refer to [How to report a problem](http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/)
 * Suppress server connection message at boot: Enable if you do not want to display the notification when your server is online.
 * Reset Local Kodi DB: This option will wipe your Kodi database clean. You will also have the option to reset your Emby user information if need be.
