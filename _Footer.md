@@ -1,1 +1,1 @@
-Authors: im85288, xnappo, null_pointer, marcelveldt and angelblue05
+Devs: im85288, xnappo, null_pointer, marcelveldt and angelblue05
