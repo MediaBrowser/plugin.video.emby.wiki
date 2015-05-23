@@ -1,4 +1,4 @@
-# Emby for Kodi settings
+## Emby for Kodi settings
 Below is a description of the function of each setting for the Emby for Kodi add-on.
  
 ### Emby
