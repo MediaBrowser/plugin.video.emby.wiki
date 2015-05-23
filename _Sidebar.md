@@ -8,5 +8,5 @@
 * Cache your images
 * Parental control
 * Using Emby Webclient with Kodi
-* [Add or remove additional users from Emby session](Add-user-to-Emby-session)
+* [Add or remove users from session](Add-user-to-Emby-session)
 * Setting up your keymap
