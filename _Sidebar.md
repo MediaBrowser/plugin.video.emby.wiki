@@ -3,8 +3,7 @@
 * [Settings](Emby-for-kodi-settings)
 
 ### Additional info
-* Choose your Kodi skin
-* Emby user views and setting them as home menus
+* Skins and home menus
 * Cache your images
 * [Parental control](Parental-control)
 * Using Emby Webclient with Kodi
