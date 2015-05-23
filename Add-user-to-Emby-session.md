@@ -1,5 +1,3 @@
-## Add or Remove users from your viewing session
-
 This feature allows you to add additional users to your viewing session. This means any users added will share the playstate of any item being watched. This can be useful when there's more than one Emby user from the same server watching the same content on the same device. If you pause the item, the resume point will be created for every users and so on.
  
 **Access the option:**
