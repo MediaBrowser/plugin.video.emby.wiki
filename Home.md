@@ -4,14 +4,14 @@ With Emby for Kodi, you are now able to import your Emby library into Kodi. This
 
 **What you need:**
 
-*     Kodi Helix 14.2 or Kodi Isengard #
-*     Emby repository **Stable:** http://cdn.mediabrow...bmb3c-1.0.2.zip   or    **Beta:** http://cdn.mediabrow...kodi-1.0.1.zip 
-*     Your Emby server up and running
+* Kodi Helix 14.2 or Kodi Isengard #
+* Emby repository [**Stable**](http://cdn.mediabrowser.tv/downloads/addons/xbmb3c/xbmb3c-repo/repository.xbmb3c-1.0.2.zip) or [**Beta**](http://cdn.mediabrowser.tv/downloads/addons/xbmb3c/kodi-beta-repo/repository.beta.mediabrowser.kodi-1.0.1.zip%C2%A0)
+* Your Emby server up and running
 
 **Important to note:**
 
-*     To prevent any conflicts, uninstall the "old" MediaBrowser addon in Kodi.
-*     The add-on is not compatible with MySQL database replacement in Kodi. Emby for Kodi completely replaces the need for this, as your Emby server becomes the back end to your Kodi setup.
+* To prevent any conflicts, uninstall the "old" MediaBrowser addon in Kodi.
+* The add-on is not compatible with MySQL database replacement in Kodi. Emby for Kodi completely replaces the need for this, as your Emby server becomes the back end to your Kodi setup.
 
 ## Getting started
 
@@ -19,34 +19,33 @@ _Now the fun begins!_
 
 **Install Emby for Kodi:**
 
-1.     In Kodi > Settings > Add-ons > Install from zip the Emby repository downloaded above.
-1.     Once installed, navigate to Add-ons > Get Add-ons > Kodi Emby stable/beta add-ons.
-1.     The listing might not appear at first. Simply press "c" on your keyboard or open the context menu while your cursor is on Kodi Emby repository and select "Force Refresh".
-1.     Install Emby for Kodi by entering the Kodi Emby repo and selecting Video Add-ons > Emby.
-1.     Restart Kodi.
+1. In Kodi > Settings > Add-ons > Install from zip the Emby repository downloaded above.
+1. Once installed, navigate to Add-ons > Get Add-ons > Kodi Emby stable/beta add-ons.
+1. The listing might not appear at first. Simply press "c" on your keyboard or open the context menu while your cursor is on Kodi Emby repository and select "Force Refresh".
+1. Install Emby for Kodi by entering the Kodi Emby repo and selecting Video Add-ons > Emby.
+1. Restart Kodi.
 
 **Setup Emby for Kodi:**
 
-1.     Once Kodi is running, you will be prompted with our Emby server auto-discovery process. You will need to set up your server and user information.
-1.     When your information is set, you will be asked to enter your password. For your convenience, if you are connected locally to your server and you have an easy-pin in place, you can use it. Otherwise, use your full password.
-1.     The initial syncing process will start and may take from 1 to 30 minutes depending on the size of the library to import. Emby for Kodi only needs to do this once per Kodi profile.
-1.     Once the full sync is done, you can browse your media in Kodi. Afterward, any content to sync is done automatically in the background and will be processed instantly (within seconds).
+1. Once Kodi is running, you will be prompted with our Emby server auto-discovery process. You will need to set up your server and user information.
+1. When your information is set, you will be asked to enter your password. For your convenience, if you are connected locally to your server and you have an easy-pin in place, you can use it. Otherwise, use your full password.
+1. The initial syncing process will start and may take from 1 to 30 minutes depending on the size of the library to import. Emby for Kodi only needs to do this once per Kodi profile.
+1. Once the full sync is done, you can browse your media in Kodi. Afterward, any content to sync is done automatically in the background and will be processed instantly (within seconds).
 
 ### Additional information
 
 Emby for Kodi currently support the following and more: Movies, Boxsets, TV Shows, Music (optional), Music Videos, Deletions of episodes (optional), Watched/Resume state. See the list below for more information.
 
-*     Emby for Kodi settings
-*     Choose your Kodi skin
-*     Emby user views and setting them as home menus
-*     Cache your images
-*     Parental control
-*     Using Emby Webclient with Kodi
-*     Add or remove additional users from Emby session
-*     Setting up your keymap
+* [Emby for Kodi settings](Emby-for-kodi-settings)
+* Choose your Kodi skin
+* Emby user views and setting them as home menus
+* Cache your images
+* Parental control
+* Using Emby Webclient with Kodi
+* Add or remove additional users from Emby session
+* Setting up your keymap
 
 **Important links**
 
-*     How to report a problem: http://emby.media/co...port-a-problem/
-*     For known issues/Feature requests, see our Trello board: http://emby.media/co...-emby-for-kodi/
-
+* [How to report a problem](http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/)
+* For known issues/Feature requests, see our [Trello board](http://emby.media/community/index.php?/topic/20681-trello-board-emby-for-kodi/)
