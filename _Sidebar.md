@@ -6,6 +6,6 @@
 * Skins and home menus
 * Cache your images
 * [Parental control](Parental-control)
-* Emby web client with Kodi
+* Web client remote control
 * [Add or remove users from session](Add-user-to-Emby-session)
 * Setting up your keymap
