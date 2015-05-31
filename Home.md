@@ -39,7 +39,7 @@ Emby for Kodi currently support the following and more: Movies, Boxsets, TV Show
 * [Emby for Kodi settings](Emby-for-kodi-settings)
 * Choose your Kodi skin
 * Emby user views and setting them as home menus
-* Cache your images
+* [Cache your images](http://emby.media/community/index.php?/topic/21706-how-to-precache-images-using-texturecachepy/)
 * Parental control
 * Using Emby Webclient with Kodi
 * [Add or remove additional users from Emby session](Add-user-to-Emby-session)
