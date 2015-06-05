@@ -4,7 +4,7 @@ With Emby for Kodi, you are now able to import your Emby library into Kodi. This
 
 **What you need:**
 
-* Kodi Helix 14.2 or Kodi Isengard #
+* Kodi Helix 14.2 or Kodi Isengard
 * Emby repository [**Stable**](http://cdn.mediabrowser.tv/downloads/addons/xbmb3c/kodi-repo/repository.emby.kodi-1.0.0.zip) or [**Beta**](http://cdn.mediabrowser.tv/downloads/addons/xbmb3c/kodi-beta-repo/repository.beta.mediabrowser.kodi-1.0.1.zip)
 * Your Emby server up and running
 
@@ -28,7 +28,7 @@ _Now the fun begins!_
 **Setup Emby for Kodi:**
 
 1. Once Kodi is running, you will be prompted with our Emby server auto-discovery process. You will need to set up your server and user information.
-1. When your information is set, you will be asked to enter your password. For your convenience, if you are connected locally to your server and you have an easy-pin in place, you can use it. Otherwise, use your full password.
+1. When your information is set, you will be asked to enter your password if you have one. For your convenience, if you are connected locally to your server and you have an easy-pin in place, you can use it. Otherwise, use your full password.
 1. The initial syncing process will start and may take from 1 to 30 minutes depending on the size of the library to import. Emby for Kodi only needs to do this once per Kodi profile.
 1. Once the full sync is done, you can browse your media in Kodi. Afterward, any content to sync is done automatically in the background and will be processed instantly (within seconds).
 
@@ -40,12 +40,13 @@ Emby for Kodi currently support the following and more: Movies, Boxsets, TV Show
 * Choose your Kodi skin
 * Emby user views and setting them as home menus
 * [Cache your images](http://emby.media/community/index.php?/topic/21706-how-to-precache-images-using-texturecachepy/)
-* Parental control
+* [Parental control](Parental-control)
 * Using Emby Webclient with Kodi
 * [Add or remove additional users from Emby session](Add-user-to-Emby-session)
 * Setting up your keymap
 
 **Important links**
 
+* [Our forums](http://emby.media/community/index.php?/forum/99-kodi/)
 * [How to report a problem](http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/)
-* For known issues/Feature requests, see our [Trello board](http://emby.media/community/index.php?/topic/20681-trello-board-emby-for-kodi/)
+* Track Emby for Kodi progress with our [Trello board](http://emby.media/community/index.php?/topic/20681-trello-board-emby-for-kodi/)
