@@ -21,7 +21,8 @@ _Now the fun begins!_
 **Install Emby for Kodi:**
 
 1. In Kodi > Settings > Add-ons > Install from zip the Emby repository downloaded above.
-1. Once installed, navigate to Add-ons > Get Add-ons > Kodi Emby stable/beta add-ons.
+1. In **Helix**: Navigate to Add-ons > Get Add-ons > Kodi Emby stable/beta add-ons.
+In **Isengard**: Add-ons > Install from repository > Kodi Emby stable/beta add-ons.
 1. The listing might not appear at first. Simply press "c" on your keyboard or open the context menu while your cursor is on Kodi Emby repository and select "Force Refresh".
 1. Install Emby for Kodi by entering the Kodi Emby repo and selecting Video Add-ons > Emby.
 1. Restart Kodi.
