@@ -5,7 +5,7 @@ With Emby for Kodi, you are now able to import your Emby library into Kodi. This
 
 **What you need:**
 
-* Kodi Helix 14.2 or Kodi Isengard beta 1
+* Kodi Helix 14.2 or Kodi Isengard beta 1 and 2
 * Emby repository [**Stable**](http://cdn.mediabrowser.tv/downloads/addons/xbmb3c/kodi-repo/repository.emby.kodi-1.0.0.zip) or [**Beta**](http://cdn.mediabrowser.tv/downloads/addons/xbmb3c/kodi-beta-repo/repository.beta.mediabrowser.kodi-1.0.1.zip)
 * Your Emby server up and running
 
