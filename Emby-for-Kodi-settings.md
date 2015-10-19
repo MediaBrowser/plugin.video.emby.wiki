@@ -14,7 +14,7 @@ Below is a description of the function of each setting for the Emby for Kodi add
 ### Sync Options
 * Show sync progress on screen: Enable to display a visual dialog when background syncs happen.
 * Enable Music Library Sync: Optional, can be enable before or after the initial sync. A Kodi restart is required if you enable the option at a later time.
-* Use local paths instead of addon redirect for playback: This will use actual file paths to your media files in the Kodi database instead of pointing to the plugin.  These paths come from the Emby server.  Make sure the Kodi client has access to the same paths used by Emby, or use Path Substitution in the Library options on the server.  There may be some loss of functionality with this method - such as no reporting of playback status on server dashboard.
+* Use local paths instead of addon redirect for playback: This will use actual file paths to your media files in the Kodi database instead of pointing to the plugin.  These paths come from the Emby server.  Make sure the Kodi client has access to the same paths used by Emby, or use Path Substitution in the Library options on the server.  There may be some loss of functionality with this method - such as Emby cinema mode, parental access (schedule restrictions).
 * Auto add images to the Kodi texture cache: Caches artwork immediately during sync processes. This helps artwork be displayed properly in advanced skins without having to wait for Kodi to update cache in the background.
 
 ### Playback
