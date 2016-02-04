@@ -35,7 +35,7 @@ In **Isengard or higher**: Add-ons > Install from repository > Kodi Emby stable/
 
 ### Additional information
 
-Emby for Kodi currently support the following and more: Movies, Boxsets, TV Shows, Music (optional), Music Videos, Deletions of episodes (optional), Watched/Resume state. See the list below for more information.
+Emby for Kodi currently support the following and more: Movies, Boxsets, TV Shows, Music (optional), Music Videos, Home Videos, Pictures, Deletions of movies/episodes (optional), Watched/Resume state. See the list below for more information.
 
 * [Emby for Kodi settings](Emby-for-kodi-settings)
 * Choose your Kodi skin
