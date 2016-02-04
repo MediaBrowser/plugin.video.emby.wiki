@@ -5,13 +5,12 @@ With Emby for Kodi, you are now able to import your Emby library into Kodi. This
 
 **What you need:**
 
-* Release candidate for Kodi Helix or Kodi Isengard
+* Release candidate for Kodi Helix, Kodi Isengard or Kodi Jarvis
 * Emby repository [**Stable**](http://www.mb3admin.com/downloads/addons/xbmb3c/kodi-repo/repository.emby.kodi-1.0.2.zip) or [**Beta**](http://www.mb3admin.com/downloads/addons/xbmb3c/kodi-beta-repo/repository.beta.mediabrowser.kodi-1.0.4.zip)
-* Your Emby server up and running
+* Your Emby server up and running with your media libraries already established under your server dashboard > Library.
 
 **Important to note:**
 
-* To prevent any conflicts, uninstall the "old" MediaBrowser addon in Kodi.
 * The add-on is not compatible with MySQL database replacement in Kodi. Emby for Kodi completely replaces the need for this, as your Emby server becomes the back end to your Kodi setup.
 
 ## Getting started
@@ -22,7 +21,7 @@ _Now the fun begins!_
 
 1. In Kodi > Settings > Add-ons > Install from zip the Emby repository downloaded above.
 1. In **Helix**: Navigate to Add-ons > Get Add-ons > Kodi Emby stable/beta add-ons.
-In **Isengard**: Add-ons > Install from repository > Kodi Emby stable/beta add-ons.
+In **Isengard or higher**: Add-ons > Install from repository > Kodi Emby stable/beta add-ons.
 1. The listing might not appear at first. Simply press "c" on your keyboard or open the context menu while your cursor is on Kodi Emby repository and select "Force Refresh".
 1. Install Emby for Kodi by entering the Kodi Emby repo and selecting Video Add-ons > Emby.
 1. Restart Kodi.
@@ -31,7 +30,7 @@ In **Isengard**: Add-ons > Install from repository > Kodi Emby stable/beta add-o
 
 1. Once Kodi is running, you will be prompted with our Emby server auto-discovery process. You will need to set up your server and user information.
 1. When your information is set, you will be asked to enter your password if you have one. For your convenience, if you are connected locally to your server and you have an easy-pin in place, you can use it. Otherwise, use your full password.
-1. The initial syncing process will start and may take from 1 to 30 minutes depending on the size of the library to import. Emby for Kodi only needs to do this once per Kodi profile.
+1. The initial syncing process will start. The add-on will gather your content's metadata per media type and process each section. The length of time will depend on the size of your library. Emby for Kodi only needs to do this once per Kodi profile.
 1. Once the full sync is done, you can browse your media in Kodi. Afterward, any content to sync is done automatically in the background and will be processed instantly (within seconds).
 
 ### Additional information
