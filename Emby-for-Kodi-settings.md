@@ -20,7 +20,7 @@ Below is a description of each setting for the Emby for Kodi add-on. Each Kodi p
 * **Sync empty TV Shows:** Does exactly what it says.
 * **Playback mode:** Add-on|Native - This determines the type of playback used for your files. Changing mode requires a database reset.
     * Add-on (default): This playback mode is controlled by the add-on. You can direct play/direct stream/transcode and use the Emby cinema feature. It will also follow your parental access schedule, if you have it enabled.
-    * Native (direct paths): This mode is suggested for low powered device and maximum compatibility with other Kodi add-ons. The playback is controlled by Kodi, so Emby features that affects this area are limited. This will use actual file paths to your media files. These paths come from your Emby server.  Make sure the Kodi client has access to the same paths used by Emby, or use Path Substitution in the Library options on the server.
+    * Native (direct paths): This mode is suggested for low powered device and maximum compatibility with other Kodi add-ons. The playback is controlled by Kodi, so Emby features that effect this area are limited. This will use actual file paths to your media files. These paths come from your Emby server.  Make sure the Kodi client has access to the same paths used by Emby, or use Path Substitution in the Library options on the server.
 * **Enable Music library:** Sync your Emby music library to Kodi. A reset is required if you modify either of these settings.
     * Direct stream the music library: Enable this setting only if you plan to listen to music outside the server's network.
 * **Import music song rating directly from files:** This will scrape the song rating from your music files ID3 tags into the Kodi library. This will slow down the initial sync during the songs processing.
@@ -52,8 +52,8 @@ The current conversion will apply:
 * **Enable server connection message on startup:** This displays the welcome message you see when loading the Kodi profile.
 * **Enable server restart message:** This displays when the Emby server is restarting.
 * **Enable new content notification:** This displays a quick notification when new content is added to Kodi.
-    * Duration for the video library: Affects the duration of the movies, music videos and tv shows pop up (in seconds).
-    * Duration for the music library: Affects the duration of the songs pop up (in seconds).
+    * Duration for the video library: Effects the duration of the movies, music videos and tv shows pop up (in seconds).
+    * Duration for the music library: Effects the duration of the songs pop up (in seconds).
 
 ### Advanced
 * **Log level:** None|Info|Debug Turn on logging for troubleshooting. Having this set to debug may slow the add-on process. Refer to [How to report a problem](http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/)
