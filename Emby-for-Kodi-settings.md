@@ -52,8 +52,8 @@ The current conversion will apply:
 * **Enable server connection message on startup:** This displays the welcome message you see when loading the Kodi profile.
 * **Enable server restart message:** This displays when the Emby server is restarting.
 * **Enable new content notification:** This displays a quick notification when new content is added to Kodi.
-    * Duration of the video library: Affects the duration of the movies, music videos and tv shows pop up (in seconds).
-    * Duration of the music library: Affects the duration of the songs pop up (in seconds).
+    * Duration of the video library: Effects the duration of the movies, music videos and tv shows pop up (in seconds).
+    * Duration of the music library: Effects the duration of the songs pop up (in seconds).
 
 ### Advanced
 * **Log level:** None|Info|Debug Turn on logging for troubleshooting. Having this set to debug may slow the add-on process. Refer to [How to report a problem](http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/)
