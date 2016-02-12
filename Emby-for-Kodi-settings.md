@@ -38,7 +38,7 @@ The current conversion will apply:
 * **Network credentials:** This will take you through the process of setting up your Samba(SMB) access credentials for your network. Samba is the protocol used by Windows file sharing.
 * **Enable emby cinema mode:** This enables playback of trailers before the main content. You can find more information in your server dashboard > Playback > Cinema Mode.
     * Ask to play trailers: Makes the trailers optional at playback time.
-* **[Offer delete after playback](#deleteplayback):** After viewing content, this will prompt you to delete it from your Emby library (it will only succeed if the Emby user has proper permissions)
+* **Offer delete after playback <a id="deleteplayback"></a>:** After viewing content, this will prompt you to delete it from your Emby library (it will only succeed if the Emby user has proper permissions)
     * For Episodes Offer to delete after viewing an episode
     * For Movies: Offer to delete after viewing a movie
 * **Jump back on resume:** When resuming content, jumps back playback by x seconds.
