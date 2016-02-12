@@ -23,6 +23,8 @@ Below is a description of each setting for the Emby for Kodi add-on. Each Kodi p
     * Native (direct paths): This mode is suggested for low powered device and maximum compatibility with other Kodi add-ons. The playback is controlled by Kodi, so Emby features that effect this area are limited. This will use actual file paths to your media files. These paths come from your Emby server.  Make sure the Kodi client has access to the same paths used by Emby, or use Path Substitution in the Library options on the server.
 * **Enable Music library:** Sync your Emby music library to Kodi. A reset is required if you modify either of these settings.
     * Direct stream the music library: Enable this setting only if you plan to listen to music outside the server's network.
+
+##### Music metadata options (not compatible with direct stream)
 * **Import music song rating directly from files:** This will scrape the song rating from your music files ID3 tags into the Kodi library. This will slow down the initial sync during the songs processing.
 * **Convert music song rating to Emby rating:** Update your Emby rating, such as like, dislike and favourite for songs based on the ID3 song rating (Emby doesn't support the 5 star rating).
 The current conversion will apply:
@@ -36,10 +38,9 @@ The current conversion will apply:
 * **Network credentials:** This will take you through the process of setting up your Samba(SMB) access credentials for your network. Samba is the protocol used by Windows file sharing.
 * **Enable emby cinema mode:** This enables playback of trailers before the main content. You can find more information in your server dashboard > Playback > Cinema Mode.
     * Ask to play trailers: Makes the trailers optional at playback time.
-* **Offer delete after playback:** After viewing content, this will prompt you to delete it from your Emby library (it will only succeed if the Emby user has proper permissions)
+* **[Offer delete after playback](#deleteplayback):** After viewing content, this will prompt you to delete it from your Emby library (it will only succeed if the Emby user has proper permissions)
     * For Episodes Offer to delete after viewing an episode
     * For Movies: Offer to delete after viewing a movie
-    * Skip delete confirmation: This will skip the prompt and automatically delete the item.
 * **Jump back on resume:** When resuming content, jumps back playback by x seconds.
 * **Play from HTTP instead of SMB:** Enable this option to direct stream/transcode. If you are connected to your Emby server remotely, this option will need to be enabled.
     * Video quality: Leave the default value or the highest possible to avoid transcoding.
@@ -49,6 +50,12 @@ The current conversion will apply:
 * **Enable enhanced images:** Enable special image treatment such as Emby CoverArt.
 * **Ignore specials in next episodes:** Do not display specials episodes in NextUp.
 * **Permanent users to add to the session:** Start the Kodi session with additional Emby users. You should follow this format for multiple users: "Emby Username,Emby Username"
+
+##### Skip Emby delete confirmation
+* **For the context menu:** Disables the Emby prompt when deleting via the Kodi interface
+* **After playback:** Requires [offer delete after playback](#deleteplayback) to be enabled. Caution!! Disabling the prompt will automatically delete the content when pressing Stop and the played percentage is higher than what is set in your Emby server (dashboard > Playback > Max Resume percentage).
+
+##### Server messages
 * **Enable server connection message on startup:** This displays the welcome message you see when loading the Kodi profile.
 * **Enable server restart message:** This displays when the Emby server is restarting.
 * **Enable new content notification:** This displays a quick notification when new content is added to Kodi.
