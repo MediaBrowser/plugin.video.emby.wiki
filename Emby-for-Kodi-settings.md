@@ -63,6 +63,6 @@ The current conversion will apply:
     * Duration of the music library: Controls the duration of the songs pop up (in seconds).
 
 ### Advanced
-* **Log level:** None|Info|Debug Turn on logging for troubleshooting. Having this set to debug may slow the add-on process. Refer to [How to report a problem](http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/)
+* **Log level:** None|Info|Debug Turn on logging for troubleshooting. Having this set to debug may slow the add-on process. Refer to <a href="http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/" target="_blank">How to report a problem</a>
 * **Startup delay:** Delay the add-on from loading for x seconds. This is useful to give time for your server to wake up.
 * **Reset Local Kodi database:** Wipe your Kodi database clean and other Emby files created by the add-on. This option will also allow you to reset your Emby add-on settings.
