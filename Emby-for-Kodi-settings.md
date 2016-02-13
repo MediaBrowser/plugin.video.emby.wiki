@@ -53,9 +53,9 @@ The current conversion will apply:
 * **Permanent users to add to the session:** Start the Kodi session with additional Emby users. You should follow this format for multiple users: "Emby Username,Emby Username"
 
 ##### Server messages
-* **Enable server connection message on startup:** This displays the welcome message you see when loading the Kodi profile. Setting the time value to 0 will disable the notification for the media type.
+* **Enable server connection message on startup:** This displays the welcome message you see when loading the Kodi profile.
 * **Enable server restart message:** This displays when the Emby server is restarting.
-* **Enable new content notification:** This displays a quick notification when new content is added to Kodi.
+* **Enable new content notification:** This displays a quick notification when new content is added to Kodi. Setting the time value to 0 will disable the notification for the media type.
     * Duration of the video library: Controls the duration of the movies, music videos and tv shows pop up (in seconds).
     * Duration of the music library: Controls the duration of the songs pop up (in seconds).
 
