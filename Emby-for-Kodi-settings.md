@@ -49,7 +49,7 @@ The current conversion will apply:
 ### Extras
 * **Enable enhanced images:** Enable special image treatment such as Emby CoverArt.
 * **Ignore specials in next episodes:** Do not display specials episodes in NextUp.
-* **Skip Emby delete confirmation for the context menu:** Disables the Emby prompt when deleting via the Kodi interface.
+* **Skip Emby delete confirmation for the context menu:** Use this setting at your own risk. Disables the Emby prompt when deleting via the Kodi interface.
 * **Permanent users to add to the session:** Start the Kodi session with additional Emby users. You should follow this format for multiple users: "Emby Username,Emby Username"
 
 ##### Server messages
