@@ -1,6 +1,6 @@
 ### Home
 * [Get started](home)
-* [Install Kodi Emby repository](Emby-source)
+* [Install Kodi Emby repository](Emby-Repository)
 * [Settings](Emby-for-kodi-settings)
 
 ### Additional info
