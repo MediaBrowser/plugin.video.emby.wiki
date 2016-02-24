@@ -6,7 +6,7 @@ With Emby for Kodi, you are now able to import your Emby library into Kodi. This
 **What you need:**
 
 * Release candidate for Kodi Helix, Kodi Isengard or Kodi Jarvis
-* Emby repository by installing from zip: [**Stable**](http://kodi.emby.media/repository.emby.kodi-1.0.3.zip) or [**Beta**](http://kodi.emby.media/repository.beta.emby.kodi-1.0.5.zip) or **NEW!** you can add http://kodi.emby.media as a Kodi source and install them directly in Kodi.  Find out more [**here**](Emby-source)!
+* Emby repository by installing from zip: [**Stable**](http://kodi.emby.media/repository.emby.kodi-1.0.3.zip) or [**Beta**](http://kodi.emby.media/repository.beta.emby.kodi-1.0.5.zip) or **NEW!** you can add http://kodi.emby.media as a Kodi source and install them directly in Kodi.  Find out more [**here**](Emby-Repository)!
 * Your Emby server up and running with your media libraries already established under your server dashboard > Library.
 
 **Important to note:**
