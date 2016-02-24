@@ -1,5 +1,3 @@
-## Emby Repository
-
 You can now install our Emby repositories directly from Kodi. It's so convenient!
 
 ###
