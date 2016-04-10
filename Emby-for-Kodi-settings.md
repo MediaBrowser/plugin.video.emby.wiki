@@ -19,7 +19,7 @@ Below is a description of each setting for the Emby for Kodi add-on. Each Kodi p
 * **Limit artwork cache threads:** Mostly for rpi artwork syncing improvements. Enable this setting if you experience a loop during the initial sync. You can start with the highest thread number and decrease as needed.
 * **Sync empty TV Shows:** Does exactly what it says.
 * **Playback mode:** Add-on|Native - This determines the type of playback used for your files. Changing mode requires a database reset.
-    * _**Add-on**(default)_: This playback mode is controlled by the add-on. You can direct play/direct stream/transcode and use the Emby cinema feature. It will also follow your parental access schedule, if you have it enabled.
+    * _**Add-on**(default)_: This playback mode is controlled by the add-on. You can direct play/direct stream/transcode and use the Emby cinema feature. It will also follow your parental access schedule, if you have it enabled. This is the only mode that will allow for remote playback.
     * _**Native**(direct paths)_: This mode is suggested for low powered device and maximum compatibility with other Kodi add-ons. The playback is controlled by Kodi, so Emby features that effect this area are limited. You will only be able to direct play. This mode will import actual file paths to your media files. These paths come from your Emby server.  Make sure the Kodi client has access to the same paths used by Emby, or use Path Substitution in the Library options prior to syncing your content.
 * **Enable Music library:** Sync your Emby music library to Kodi. A reset is required if you modify either of these settings.
     * Direct stream the music library: Enable this setting only if you plan to listen to music outside the server's network.
