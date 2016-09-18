@@ -10,3 +10,9 @@ There are many ways to access this feature. You are free to pick whatever option
 **How it works:**
 
 If you have no additional users at first, it will display a dialog with the list of users available to be added. If you do have additional users when using the option, it will give you the option to add more users or remove existing users from the session. You will also see this information reflected in your Emby server dashboard, under active devices.
+
+## Permanent users added to session
+
+If you want your Kodi session to always start with the same additional Emby users, you can specify their usernames in the Emby add-on settings > Extras > Permanent users to add to the session.
+
+`format: username or username,username (Note there's no space in-between)`
