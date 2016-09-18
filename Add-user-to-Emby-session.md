@@ -13,6 +13,6 @@ If you have no additional users at first, it will display a dialog with the list
 
 ## Permanent users added to session
 
-If you want your Kodi session to always start with the same additional Emby users, you can specify their usernames in the Emby add-on settings > Extras > Permanent users to add to the session.
+If you want your Kodi session to always start with the same additional Emby users, you can specify their username in the Emby add-on settings > Extras > Permanent users to add to the session.
 
 `format: username or username,username (Note there's no space in-between)`
