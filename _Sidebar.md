@@ -2,6 +2,7 @@
 * [Get started](home)
 * [Install Kodi Emby repository](Emby-Repository)
 * [Settings](Emby-for-kodi-settings)
+* [Create and restore backup](Create-and-restore-from-backup)
 
 ### Additional info
 * Skins and home menus
