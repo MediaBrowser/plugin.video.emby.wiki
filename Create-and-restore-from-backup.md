@@ -10,7 +10,7 @@ You will need to setup your backup folder before you can backup your files. The 
 
 You will need to restore from a same Kodi version backup (i.e. In Kodi Jarvis, restore using a Kodi Jarvis backup). You can re-apply your Emby add-on profile with the [Kodi File Manager](#kodi-file-manager) or by doing a [Manual restore](#manual-restore).
 
-### Kodi File Manager
+### Option 1: Kodi File Manager
 
 Open the Kodi File Manager.
 
@@ -24,7 +24,7 @@ In the first pane, navigate to your backup folder. In the second pane, enter the
 
 ![CopyFolder](http://i.imgur.com/dxhitqZ.png)
 
-### Manual restore
+### Option 2: Manual restore
 
 Exit Kodi. Copy the content of your backup folder into the Kodi "userdata/%profile%/" folder and overwrite the existing files.
 
