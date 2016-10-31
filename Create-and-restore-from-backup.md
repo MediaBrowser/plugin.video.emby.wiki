@@ -1,6 +1,6 @@
 ## Create a backup
 
-Create a backup of your current emby add-on profile files. This includes your "/addon_data/plugin.video.emby/" folder containing the add-on settings and MyVideosxx.db, MyMusicxx.db (if music is enabled).
+Create a backup of your current emby add-on profile files. This includes your "/addon_data/plugin.video.emby/" folder containing the add-on settings and the following databases: emby.db, MyVideosxx.db, MyMusicxx.db (if music is enabled).
 
 You will need to setup your backup folder before you can backup your files. The option is found in the add-on settings > advanced tab. Once your folder is set, you can proceed accordingly.
 
