@@ -8,7 +8,7 @@ You will need to setup your backup folder before you can backup your files. The 
 
 ## Restore from a backup
 
-You will need to restore from a same Kodi version backup (i.e. In Kodi Jarvis, restore using a Kodi Jarvis backup). You can re-apply your Emby add-on profile with the [Kodi File Manager](#kodi-file-manager) or by doing a [Manual restore](#manual-restore).
+You will need to restore from a same Kodi version backup (i.e. In Kodi Jarvis, restore using a Kodi Jarvis backup). You can re-apply your Emby add-on profile with the [Kodi File Manager](#option-1-kodi-file-manager) or by doing a [Manual restore](#option-2-manual-restore).
 
 ### Option 1: Kodi File Manager
 
