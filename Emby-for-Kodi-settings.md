@@ -12,9 +12,11 @@ Below is a description of each setting for the Emby for Kodi add-on. Each Kodi p
 * **Reset login attempts:** This option is to retry authenticating yourself in Emby for Kodi. If you fail to enter the correct password twice, you can use this option to try again or simply restart Kodi.
 
 ### Sync Options
+* **Enable database locked fix:** Only enable this if the add-on conflicts with database writing from Kodi. This will drastically reduce the speed of writing to the database, extending the time it takes to update your content. Please disable this setting if enabled, before doing a database reset to maximize performance at that time.
 * **Enable fast startup:** Requires the Emby Kodi Sync Queue server plugin to be installed, which keeps track of events while your Kodi is offline. Enable this setting and install the server plugin to improve the Emby for Kodi add-on startup sync speed.
 * **Show syncing progress:** Enable to display a visual dialog when the incremental sync runs.
-* **Maximum items to request from the server at once:** Requires the Emby Kodi Sync Queue server plugin to be installed, which keeps track of events while your Kodi is offline. Enable this setting and install the server plugin to improve the Emby for Kodi add-on startup sync speed.
+* **Maximum items to request from the server per download thread:** Think of a thread as a page, how much content should the add-on load per page. Reduce the number if your server is timing out while gathering your content.
+    * **Download threads:** Recommended 2-3 but can be increased if the client and server can handle it. This will determine how many items your server will return at once, based on the Maximum items to request. _For example, 3 download threads with a maximum of 15 items per thread will gather 45 items at once from your server._
 * **Force artwork caching:** Caches artwork immediately during sync processes. This helps artwork display faster without having to wait for Kodi to update cache in the background.
 * **Limit artwork cache threads:** Mostly for rpi artwork syncing improvements. Enable this setting if you experience a loop during the initial sync. You can start with the highest thread number and decrease as needed.
 * **Sync empty TV Shows:** Does exactly what it says.
@@ -54,6 +56,7 @@ The current conversion will apply:
 
 ##### Server messages
 * **Enable server connection message on startup:** This displays the welcome message you see when loading the Kodi profile.
+* **Enable server offline message:** This displays a warning when the Emby server is unavailable.
 * **Enable server restart message:** This displays when the Emby server is restarting.
 * **Enable new content notification:** This displays a quick notification when new content is added to Kodi. Setting the time value to 0 will disable the notification for the media type.
     * Duration of the video library: Controls the duration of the movies, music videos and tv shows pop up (in seconds).
