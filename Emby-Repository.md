@@ -12,7 +12,7 @@ The url is http://kodi.emby.media  You can name the source as you wish.
 
 The source is now added. Navigate add-ons > box icon with down arrow (at the bottom) > Install from zip.
 
-![Installzip] (http://i.imgur.com/LOHgBN2.jpg)
+![Installzip](http://i.imgur.com/LOHgBN2.jpg)
 ![Installzip2](http://i.imgur.com/ewhdQpp.jpg)
 ![Source](http://i.imgur.com/gXdmoSl.jpg)
 
