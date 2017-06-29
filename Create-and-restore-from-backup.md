@@ -14,7 +14,8 @@ You will need to restore from a same Kodi version backup (i.e. In Kodi Jarvis, r
 
 Open the Kodi File Manager.
 
-![FileManager](http://i.imgur.com/Nq9i7uz.png)
+![FileManager](http://i.imgur.com/wSDdNAE.jpg)
+![FileManager](http://i.imgur.com/nYNq3mb.jpg)
 
 In the first pane, navigate to your backup folder. In the second pane, enter the "Profile directory".
 
