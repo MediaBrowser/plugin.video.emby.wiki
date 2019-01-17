@@ -44,7 +44,6 @@ Emby for Kodi currently support the following and more: Movies, Boxsets, TV Show
 * [Parental control](Parental-control)
 * Using Emby Webclient with Kodi
 * [Add or remove additional users from Emby session](Add-user-to-Emby-session)
-* Setting up your keymap
 
 **Important links**
 
