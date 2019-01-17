@@ -50,4 +50,3 @@ Emby for Kodi currently support the following and more: Movies, Boxsets, TV Show
 
 * [Our forums](http://emby.media/community/index.php?/forum/99-kodi/)
 * [How to report a problem](http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/)
-* Track Emby for Kodi progress with our [Trello board](http://emby.media/community/index.php?/topic/20681-trello-board-emby-for-kodi/)
