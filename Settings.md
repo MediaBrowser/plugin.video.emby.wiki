@@ -178,13 +178,13 @@ Restart the Emby for Kodi service. This will rerun all startup events without ex
 **Startup delay (in seconds)**  
 Delay the add-on from loading for x seconds. This is useful to give time for your server to wake up.
 
-**Check for updates**
+**Check for updates**  
 Check if there's a new patch available for Emby for Kodi.
 
-**Developer mode**
+**Developer mode**  
 Do not enable unless you know what you are doing. Only for testing purposes. Restart the Emby for Kodi service after enabling to apply bleeding edge patches.
 
-**Backup folder**
+**Backup folder**  
 Backup your Emby for Kodi setup. This includes your database files and your addon_data files. For more information, see [Create and restore from backup](Create-and-restore-from-backup#) 
 
 <div align="right">
