@@ -1,12 +1,12 @@
 ## Settings
 Below is a description of each setting for the Emby for Kodi add-on. Each Kodi profile will have their own set of settings.
 
-1. [Emby for Kodi](Settings#emby-for-kodi): Connection information
-2. [Sync](Settings#sync): Syncing options, Kodi companion
-3. [Playback](Settings#playback): Cinema mode, transcode options, resume and delete after playback
-4. [Interface](Settings#interface): Context menu, notifications, permanent users in the session
-5. [Plugin](Settings#plugin): Dynamic plugin listing options
-6. [Advanced](Settings#advanced): Logging, device id, service options, backup
+* [Emby for Kodi](Settings#emby-for-kodi): Connection information
+* [Sync](Settings#sync): Syncing options, Kodi companion
+* [Playback](Settings#playback): Cinema mode, transcode options, resume and delete after playback
+* [Interface](Settings#interface): Context menu, notifications, permanent users in the session
+* [Plugin](Settings#plugin): Dynamic plugin listing options
+* [Advanced](Settings#advanced): Logging, device id, service options, backup
 ___
 ### Emby for Kodi
 **Login method**  
