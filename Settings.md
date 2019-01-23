@@ -1,68 +1,192 @@
+## Settings
 Below is a description of each setting for the Emby for Kodi add-on. Each Kodi profile will have their own set of settings.
- 
+
+1. [Emby for Kodi](Settings#emby-for-kodi): Connection information
+2. [Sync](Settings#sync): Syncing options, Kodi companion
+3. [Playback](Settings#playback): Cinema mode, transcode options, resume and delete after playback
+4. [Interface](Settings#interface): Context menu, notifications, permanent users in the session
+5. [Plugin](Settings#plugin): Dynamic plugin listing options
+6. [Advanced](Settings#advanced): Logging, device id, service options, backup
+___
 ### Emby for Kodi
-* **Primary Server Address:** IP or URL to your Emby server. It works for local or remote servers.
-* **Use Alternate Address:** Specify an External IP address for when you are away from home.  Only to be used to point to the same server as the Primary address.  Use in conjunction with "Play from HTTP" option and specify max bitrate to enable transcoding.
-* **Port Number:** Port to your Emby server - By default, it is 8096 (HTTP) or 8920 (HTTPS), unless you manually changed it.
-* **Username:** Your Emby username
-* **Enable HTTPS:**
-    * ​Verify Host SSL Certificate: This is the same as when you access via browser (bypass the SSL warning). This should be left disabled if you are using a self-signed certificate.
-    * Client SSL certificate: Takes a .pem certificate. This is not required if you are using a self-signed certificate.
-* **Use alternate Device Name:** By default, the add-on uses the Kodi device name (under settings > services). Enable to specify an alternate name which is referenced in your Emby server.
-* **Reset login attempts:** This option is to retry authenticating yourself in Emby for Kodi. If you fail to enter the correct password twice, you can use this option to try again or simply restart Kodi.
+**Login method**  
+Toggle between Manual login and Emby connect login information. You can sign into your Emby connect here if you connected manually.
 
-### Sync Options
-* **Enable database locked fix:** Only enable this if the add-on conflicts with database writing from Kodi. This will drastically reduce the speed of writing to the database, extending the time it takes to update your content. Please disable this setting if enabled, before doing a database reset to maximize performance at that time.
-* **Enable fast startup:** Requires the Emby Kodi Sync Queue server plugin to be installed, which keeps track of events while your Kodi is offline. Enable this setting and install the server plugin to improve the Emby for Kodi add-on startup sync speed.
-* **Show syncing progress:** Enable to display a visual dialog when the incremental sync runs.
-* **Maximum items to request from the server per download thread:** Think of a thread as a page, how much content should the add-on load per page. Reduce the number if your server is timing out while gathering your content.
-    * **Download threads:** Recommended 2-3 but can be increased if the client and server can handle it. This will determine how many items your server will return at once, based on the Maximum items to request. _For example, 3 download threads with a maximum of 15 items per thread will gather 45 items at once from your server._
-* **Force artwork caching:** Caches artwork immediately during sync processes. This helps artwork display faster without having to wait for Kodi to update cache in the background.
-* **Limit artwork cache threads:** Mostly for rpi artwork syncing improvements. Enable this setting if you experience a loop during the initial sync. You can start with the highest thread number and decrease as needed.
-* **Sync empty TV Shows:** Does exactly what it says.
-* **Playback mode:** Add-on|Native - This determines the type of playback used for your files. Changing mode requires a database reset.
-    * _**Add-on**(default)_: This playback mode is controlled by the add-on. You can direct play/direct stream/transcode and use the Emby cinema feature. It will also follow your parental access schedule, if you have it enabled. This is the only mode that will allow for remote playback.
-    * _**Native**(direct paths)_: This mode is suggested for low powered device and maximum compatibility with other Kodi add-ons. The playback is controlled by Kodi, so Emby features that effect this area are limited. You will only be able to direct play. This mode will import actual file paths to your media files. These paths come from your Emby server.  Make sure the Kodi client has access to the same paths used by Emby, or use Path Substitution in the Library options prior to syncing your content.
-* **Enable Music library:** Sync your Emby music library to Kodi. A reset is required if you modify either of these settings.
-    * Direct stream the music library: Enable this setting only if you plan to listen to music outside the server's network.
+**Username, Server name and address**  
+For display purpose only. This reflects the information the add-on is using to connect to Emby.
 
-##### Music metadata options (not compatible with direct stream)
-* **Import music song rating directly from files:** This will scrape the song rating from your music files ID3 tags into the Kodi library. This will slow down the initial sync during the songs processing.
-* **Convert music song rating to Emby rating:** Update your Emby rating, such as like, dislike and favourite for songs based on the ID3 song rating (Emby doesn't support the 5 star rating).
-The current conversion will apply:
-    * Rating 0: Emby dislike
-    * Rating 1,2: Emby neutral (no like, favourite or dislike)
-    * Rating 3,4: Emby like
-    * Rating 5: Emby favourite
-* **Allow rating in song files to be updated:** Changes to the rating of a song will be written to the song file. _**Warning!** Enable this setting only for one Kodi device in your setup to prevent multiple write instances to the same file._
+**Update server information**  
+Select this option to update the server address the add-on is using. Do not use this to connect to a different server.
 
+**Verify connection**  
+This setting should be enabled, unless the Emby server is using a self signed certificate.
+
+**Use alternate device name**  
+By default, the add-on reports to Emby using your Kodi set name (Kodi settings > service settings > device name).
+
+<div align="right">
+    <b><a href="#">↥ back to top</a></b>
+</div>
+
+___
+### Sync
+**Enable Kodi companion**  
+The add-on uses the server plugin Kodi companion to retrieve the latest content updates since Kodi was last online.  
+* ***Enable notification if update count is greater than***  
+This will alert you if the startup sync has a lot of updates. Adjust the number to control when it will prompt you.  
+
+**Enable sync during playback**  
+If the add-on receives content update during playback, it will process them immediately.
+
+**Allow the screensaver during syncs**  
+Allow the screensaver and sleep mode during syncs. The sync might be interrupted otherwise.
+
+**Playback mode**  
+This determines the type of playback used for your files. Changing mode requires a database reset.  
+* _**Add-on** (recommended)_  
+This playback mode is controlled by the add-on. You can direct play/direct stream/transcode and use the Emby cinema feature. It will also follow your parental access schedule if you have it enabled. This is the only mode that supports remote playback.   
+* _**Native** (direct paths)_  
+This playback mode is controlled by Kodi. This is suggested for maximum compatibility with certain Kodi add-ons. Limited Emby features for playback, you will only be able to direct play. ***Important*** This mode will import the direct paths to your media files as reported by Emby. Make sure the Kodi client has access to the paths before syncing.
+
+**Paging**  
+Control the size of your requests to the server during the syncs. Imagine your are browsing your content on Emby. With the default values, you'd request to view 15 titles per tab (connection), for a total of 45 titles displayed at once. Adjust these values if the server is slow responding or crashes during syncs.
+
+* **Max items requested (default: 15)**  
+The amount of content retrieved at once, in a single connection. 
+* **Download threads (default: 3)**  
+The number of connections to the server to retrieve content.
+
+**Enable artwork caching**  
+This makes artwork display faster without having to wait for Kodi to cache artwork as you navigate your content. The web server (Kodi settings > service settings > control > Enable remote control via HTTP) needs to be enabled.
+
+**Enable enhanced artwork**  
+This currently only applies for Cover Art. If you have the server plugin, control if the add-on should apply Cover Art.
+
+**Compress artwork**  
+Decrease the quality of the artwork retrieved from Emby. Useful if you are short on disk space.
+
+**Sync empty shows**  
+If the add-on should sync empty shows.
+
+**Sync Rotten Tomatoes ratings**  
+Requires the OMDb server plugin. The ratings are retrieve from Emby. This replaces the user ratings in Kodi.
+
+<div align="right">
+    <b><a href="#">↥ back to top</a></b>
+</div>
+
+___
 ### Playback
-* **Network credentials:** This will take you through the process of setting up your Samba(SMB) access credentials for your network. Samba is the protocol used by Windows file sharing.
-* **Enable emby cinema mode:** This enables playback of trailers before the main content. You can find more information in your server dashboard > Playback > Cinema Mode.
-    * Ask to play trailers: Makes the trailers optional at playback time.
-* **Offer delete after playback:** After viewing content, this will prompt you to delete it from your Emby library (it will only succeed if the Emby user has proper permissions)
-    * For Episodes Offer to delete after viewing an episode
-    * For Movies: Offer to delete after viewing a movie
-* **Jump back on resume:** When resuming content, jumps back playback by x seconds.
-* **Play from HTTP instead of SMB:** Enable this option to direct stream/transcode. If you are connected to your Emby server remotely, this option will need to be enabled.
-    * Video quality: Leave the default value or the highest possible to avoid transcoding.
-* **Force transcode H265:** Only available when the playback mode is set to Add-on. Transcode the content to H264 for playback.
+*For add-on playback only*
 
-### Extras
-* **Enable enhanced images:** Enable special image treatment such as Emby CoverArt.
-* **Ignore specials in next episodes:** Do not display specials episodes in NextUp.
-* **Skip Emby delete confirmation for the context menu:** Use this setting at your own risk. Disables the Emby confirmation prompt when deleting via the Emby options context menu. This is only available for Kodi Isengard and higher.
-* **Permanent users to add to the session:** Start the Kodi session with additional Emby users. You should follow this format for multiple users: "Emby Username,Emby Username"
+**Enable cinema mode**  
+This enables playback of trailers before the main content. You can find more information in your server dashboard > Playback > Cinema Mode.  
+* ***Ask to play trailer***  
+Optional prompt to skip trailers.
 
-##### Server messages
-* **Enable server connection message on startup:** This displays the welcome message you see when loading the Kodi profile.
-* **Enable server offline message:** This displays a warning when the Emby server is unavailable.
-* **Enable server restart message:** This displays when the Emby server is restarting.
-* **Enable new content notification:** This displays a quick notification when new content is added to Kodi. Setting the time value to 0 will disable the notification for the media type.
-    * Duration of the video library: Controls the duration of the movies, music videos and tv shows pop up (in seconds).
-    * Duration of the music library: Controls the duration of the songs pop up (in seconds).
+**Force HTTP playback**  
+Play the file over HTTP, which is provided to Kodi by Emby. Useful if you have path issues. If the bitrate allows for it, there will be no modifications to the file, direct playing over HTTP.
+* ***Force transcode***  
+Always transcode your content regardless of the bitrate.
 
+**Transcode H265/HEVC, Hi10p**  
+Force transcode content that applies.
+
+**Enable external subtitles**  
+Attach external subtitles to video content.
+
+**Enable audio/subtitles selection**  
+If you are transcoding, you can select the audio and subtiltes stream before playback starts. If this is disabled, it will select the default streams as detected using your Emby user settings (Emby web client > Playback and Subtitles settings).
+
+**Video quality (default: 100.0 Mbps HD)**  
+Adjust the bitrate for HTTP playback. This has a direct effect on Force HTTP playback and transcode.
+
+*For native and add-on playback*
+
+**Jump back on resume (in seconds)**  
+This adjusts your resume point in Kodi.
+
+**Offer delete after playback (Movies, Episodes)**  
+Offer to delete content after playback, if the content is considered watched. 
+
+<div align="right">
+    <b><a href="#">↥ back to top</a></b>
+</div>
+
+___
+### Interface
+**Enable the context menu**  
+Display Emby context menu options.
+* ***Enable the option to transcode***  
+Display the Emby transcode entry.
+* ***Enable the option to delete***  
+Display the option to delete content.
+   * **Skip the delete confirmation** (Use at your own risk)
+
+**Permanent users**  
+Add additional users to the Emby session. The watched status of content playing will be shared with all additional users. Follow this format for multiple users: "Username1,Username2" (no space between usernames, separated by a comma)
+
+**Enable welcome, server offline, server restart messages**  
+Display appropriate notifications.
+
+**Display message**  
+For when the Emby server admin sends a message to display in Kodi.
+
+**Display the progress bar if update count greater than**  
+Display the sync progress bar when processing updates.
+
+**Enable new content (Video, Music)**  
+Display a notification when new content is added to Kodi.
+
+<div align="right">
+    <b><a href="#">↥ back to top</a></b>
+</div>
+
+___
+### Plugin
+*For dynamic listings only*
+
+**Ignore specials in next episodes**  
+Do not display special episodes in the next up listing.
+
+**Include people**  
+Retrieve people information, this is make dynamic listing load slower.
+<div align="right">
+    <b><a href="#">↥ back to top</a></b>
+</div>
+
+___
 ### Advanced
-* **Log level:** None|Info|Debug Turn on logging for troubleshooting. Having this set to debug may slow the add-on process. Refer to <a href="http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/" target="_blank">How to report a problem</a>
-* **Startup delay:** Delay the add-on from loading for x seconds. This is useful to give time for your server to wake up.
-* **Reset Local Kodi database:** Wipe your Kodi database clean and other Emby files created by the add-on. This option will also allow you to reset your Emby add-on settings.
+**Log level**  
+Turn on logging for troubleshooting. Having this set to debug may slow down the add-on. Refer to <a href="http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/" target="_blank">How to report a problem</a>
+
+**Mask sensitive information in log**  
+Hide server address and tokens in the add-on logging. This has no effect on Kodi's internal logging system.
+
+**Reset local Kodi database**  
+Wipe your Kodi database clean and other Emby files created by the add-on. This option will also allow you to reset your Emby add-on settings.
+
+**Generate a new device Id**  
+Generate a new unique Id to represent your Kodi device in Emby. If you copy Kodi userdata setup between devices, you'll need to trigger this on your new device so Emby can properly detect your devices.
+
+**Enable Emby for Kodi**  
+Toggle the Emby for Kodi service internally.
+
+**Restart Emby for Kodi**  
+Restart the Emby for Kodi service. This will rerun all startup events without exiting Kodi.
+
+**Startup delay (in seconds)**  
+Delay the add-on from loading for x seconds. This is useful to give time for your server to wake up.
+
+**Check for updates**
+Check if there's a new patch available for Emby for Kodi.
+
+**Developer mode**
+Do not enable unless you know what you are doing. Only for testing purposes. Restart the Emby for Kodi service after enabling to apply bleeding edge patches.
+
+**Backup folder**
+Backup your Emby for Kodi setup. This includes your database files and your addon_data files. For more information, see [Create and restore from backup](Create-and-restore-from-backup#) 
+
+<div align="right">
+    <b><a href="#">↥ back to top</a></b>
+</div>
