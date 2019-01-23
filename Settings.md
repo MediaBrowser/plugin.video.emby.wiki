@@ -150,7 +150,7 @@ ___
 Do not display special episodes in the next up listing.
 
 **Include people**  
-Retrieve people information, this is make dynamic listing load slower.
+Retrieve people information, this will make dynamic listings load slower.
 <div align="right">
     <b><a href="#">↥ back to top</a></b>
 </div>
