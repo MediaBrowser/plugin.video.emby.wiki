@@ -51,11 +51,11 @@ _Now the fun begins!_
 If it gives you an error regarding installing the dependencies, you can find them [**here**](http://kodi.emby.media/Public%20testing/Dependencies/).
 
 **Setup**
-
-1. Once Kodi is running, you will be prompted with our Emby server auto-discovery process. You will need to set up your server and user information.
-1. When your information is set, you will be asked to enter your password if you have one. For your convenience, if you are connected locally to your server and you have an easy-pin in place, you can use it. Otherwise, use your full password.
-1. The initial syncing process will start. The add-on will gather your content's metadata per media type and process each section. The length of time will depend on the size of your library. Emby for Kodi only needs to do this once per Kodi profile.
-1. Once the full sync is done, you can browse your media in Kodi. Afterward, any content to sync is done automatically in the background and will be processed instantly (within seconds).
+1. Once Kodi is running, you will be prompted with the Emby server auto-discovery prompt. Enter you server information or login using Emby connect to see attached servers.
+1. If you used Emby connect, skip to the next step. Select your Emby user, enter your password if you have one assigned. For your convenience, if you are connected locally to your server and you have an easy-pin in place, you can use it.
+1. Select the [playback method](Settings#sync). Add-on playback is recommended. If you use native playback mode, you will need to ensure Kodi can locate your Emby content. See FAQs for more information.
+1. Select the Emby libraries you wish to sync to Kodi. Libraries that are not synced will be available via dynamic listing (traditional Kodi plugin listing). You can add or remove libraries at any time.
+1. Once the initial sync is done, your content will be available in Kodi's library. Any content to sync is done automatically in the background and will be processed within seconds.
 
 <div align="right">
     <b><a href="#">↥ back to top</a></b>
