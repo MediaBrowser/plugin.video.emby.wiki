@@ -21,6 +21,8 @@ ___
 
 1. [Get started](Home#get-started)
 1. [Install Emby for Kodi](Home#install-emby-for-kodi)
+1. [Install Kodi companion](kodi-companion) (optional)
+1. Benefit!
 ___
 ## Get started
 **What you need**
@@ -60,22 +62,3 @@ If it gives you an error regarding installing the dependencies, you can find the
 <div align="right">
     <b><a href="#">↥ back to top</a></b>
 </div>
-
-___
-
-### Additional information
-
-Emby for Kodi currently support the following and more: Movies, Boxsets, TV Shows, Music (optional), Music Videos, Home Videos, Pictures, Deletions of movies/episodes (optional), Watched/Resume state. See the list below for more information.
-
-* [Emby for Kodi settings](Emby-for-kodi-settings)
-* Choose your Kodi skin
-* Emby user views and setting them as home menus
-* [Cache your images](http://emby.media/community/index.php?/topic/21706-how-to-precache-images-using-texturecachepy/)
-* [Parental control](Parental-control)
-* Using Emby Webclient with Kodi
-* [Add or remove additional users from Emby session](Add-user-to-Emby-session)
-
-**Important links**
-
-* [Our forums](http://emby.media/community/index.php?/forum/99-kodi/)
-* [How to report a problem](http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/)
