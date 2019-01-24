@@ -1,40 +1,67 @@
-### The wiki Will be updated soon.
 
+[![EmbyKodi_Banner](https://i.imgur.com/hx4cx41.png)](https://emby.media/community/index.php?/forum/99-kodi/)
 
-# **How to get started**
-[![Youtube Tutorial](http://i.imgur.com/jdSV7EZ.jpg)](https://youtu.be/IaecDPcXI3I?t=119)
+[![Wiki](https://img.shields.io/badge/get%20started-wiki-brightgreen.svg)](https://github.com/MediaBrowser/plugin.video.emby/wiki) 
+[![Forums](https://img.shields.io/badge/report%20issues-forums-3960C1.svg)](https://emby.media/community/index.php?/forum/99-kodi/)
+[![Donate](https://img.shields.io/badge/donate-kofi-blue.svg)](https://ko-fi.com/A5354BI)
+[![Emby](https://img.shields.io/badge/server-emby-52b54b.svg)](https://emby.media/)
+___
+## What is Emby for Kodi?
+**A whole new way to manage and view your media library.**
 
-With Emby for Kodi, you are now able to import your Emby library into Kodi. This allows you to use all the native functionalities of Kodi while using your Emby server to manage your media. It's the best of both world and you will see a great boost in performance while using Kodi. You will experience ultra smooth navigation, beautiful UIs and be able to playback any file under the sun. So let's get started!
+The Emby for Kodi add-on combines the best of Kodi - ultra smooth navigation, beautiful UIs and playback of any file under the sun, and Emby - the most powerful open source multi-client media metadata indexer and server. You can now retire your MySQL setup in favor of a more flexible setup.
 
-**What you need:**
+Synchronize your media on your Emby server to the native Kodi database, browsing your media at full speed, while retaining the ability to use other Kodi add-ons to enhance your experience. In addition, you can use any Kodi skin you'd like!
 
-* Release candidate for Kodi Helix, Kodi Isengard or Kodi Jarvis
-* Emby repository by installing from zip: [**Stable**](http://kodi.emby.media/repository.emby.kodi-1.0.3.zip) or [**Beta**](http://kodi.emby.media/repository.beta.emby.kodi-1.0.5.zip) or **NEW!** you can add http://kodi.emby.media as a Kodi source and install them directly in Kodi.  Find out more [**here**](Emby-Repository)!
+Click the banner to view Emby for Kodi in action.  
+
+[![Youtube Tutorial](http://i.imgur.com/jdSV7EZ.jpg)](https://youtu.be/IaecDPcXI3I?t=119)  
+___
+## Table of content
+
+1. [Get started](Home#get-started)
+1. [Install Emby for Kodi](Home#install-emby-for-kodi)
+___
+## Get started
+**What you need**
+
+* Currently supports Kodi Krypton, Leia
+* The Emby repository (stable, beta or both) which you can obtain with one of the following methods  
+    * **Install from zip**: [**Stable**](http://kodi.emby.media/repository.emby.kodi-1.0.3.zip) or [**Beta**](http://kodi.emby.media/repository.beta.emby.kodi-1.0.6.zip)
+    * **Sideload**: You can add http://kodi.emby.media as a Kodi source and install the repo directly in Kodi. Find out more [**here**](Emby-Repository)!
 * Your Emby server up and running with your media libraries already established under your server dashboard > Library.
 
-**Important to note:**
+**Important notes**
+- To achieve direct play, you will need to ensure your Emby library paths point to network paths (e.g: "\\\\server\Media\Movies"). See the [Emby wiki](https://github.com/MediaBrowser/Wiki/wiki/Path%20Substitution) for additional information.
+- **The addon is not (and will not be) compatible with the MySQL database replacement in Kodi.** In fact, Emby takes over the point of having a MySQL database because it acts as a "man in the middle" for your entire media library.
+- Emby for Kodi is not currently compatible with Kodi's Video Extras addon unless native playback mode is used. **Deactivate Video Extras if content start randomly playing.**
 
-* The add-on is not compatible with MySQL database replacement in Kodi. Emby for Kodi completely replaces the need for this, as your Emby server becomes the back end to your Kodi setup.
+<div align="right">
+    <b><a href="#">↥ back to top</a></b>
+</div>
 
-## Getting started
-
+___
+## Install Emby for Kodi  
 _Now the fun begins!_
 
-**Install Emby for Kodi:**
-
-1. In Kodi > Settings > Add-ons > Install from zip the Emby repository downloaded above.
-1. In **Helix**: Navigate to Add-ons > Get Add-ons > Kodi Emby stable/beta add-ons.
-In **Isengard or higher**: Add-ons > Install from repository > Kodi Emby stable/beta add-ons.
-1. The listing might not appear at first. Simply press "c" on your keyboard or open the context menu while your cursor is on Kodi Emby repository and select "Force Refresh".
+1. In Kodi > Add-ons > Install from zip the Emby repository downloaded above.
+1. Again, from Add-ons > Install from repository > Kodi Emby stable/beta add-ons.
 1. Install Emby for Kodi by entering the Kodi Emby repo and selecting Video Add-ons > Emby.
-1. Restart Kodi.
 
-**Setup Emby for Kodi:**
+If it gives you an error regarding installing the dependencies, you can find them [**here**](http://kodi.emby.media/Public%20testing/Dependencies/).
+
+**Setup**
 
 1. Once Kodi is running, you will be prompted with our Emby server auto-discovery process. You will need to set up your server and user information.
 1. When your information is set, you will be asked to enter your password if you have one. For your convenience, if you are connected locally to your server and you have an easy-pin in place, you can use it. Otherwise, use your full password.
 1. The initial syncing process will start. The add-on will gather your content's metadata per media type and process each section. The length of time will depend on the size of your library. Emby for Kodi only needs to do this once per Kodi profile.
 1. Once the full sync is done, you can browse your media in Kodi. Afterward, any content to sync is done automatically in the background and will be processed instantly (within seconds).
+
+<div align="right">
+    <b><a href="#">↥ back to top</a></b>
+</div>
+
+___
 
 ### Additional information
 
