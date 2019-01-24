@@ -8,6 +8,9 @@ You can trigger the add-on to do specific actions.
 `RunPlugin(action)`
 ___
 ## Available actions
+[**Add or remove users from the Emby session**](Add-user-to-Emby-session)  
+plugin://plugin.video.emby?mode=adduser
+
 **Add libraries**  
 plugin://plugin.video.emby?mode=addlibs
 
