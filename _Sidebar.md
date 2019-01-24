@@ -13,4 +13,4 @@
 
 ### Troubleshooting
 * [How to report an issue](how-to-report-an-issue)
-* [FAQs](faqs)
+* [Frequently asked questions](faqs)
