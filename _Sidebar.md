@@ -5,6 +5,7 @@
 * [Create and restore backup](Create-and-restore-from-backup)
 
 ### Additional info
+* [Actions](Actions)
 * Skins and home menus
 * Cache your artwork
 * [Parental control](Parental-control)
