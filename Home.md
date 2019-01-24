@@ -55,7 +55,7 @@ If it gives you an error regarding installing the dependencies, you can find the
 **Setup**
 1. Once Kodi is running, you will be prompted with the Emby server auto-discovery prompt. Enter you server information or login using Emby connect to see attached servers.
 1. If you used Emby connect, skip to the next step. Select your Emby user, enter your password if you have one assigned. For your convenience, if you are connected locally to your server and you have an easy-pin in place, you can use it.
-1. Select the [playback method](Settings#sync). Add-on playback is recommended. If you use native playback mode, you will need to ensure Kodi can locate your Emby content. See FAQs for more information.
+1. Select the [playback method](Settings#sync). Add-on playback is recommended. If you use native playback mode, you will need to ensure Kodi can locate your Emby content. See [FAQ](faq) for more information.
 1. Select the Emby libraries you wish to sync to Kodi. Libraries that are not synced will be available via dynamic listing (traditional Kodi plugin listing). You can add or remove libraries at any time.
 1. Once the initial sync is done, your content will be available in Kodi's library. Any content to sync is done automatically in the background and will be processed within seconds.
 
