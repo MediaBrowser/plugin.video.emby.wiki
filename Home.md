@@ -21,8 +21,9 @@ ___
 
 1. [Get started](Home#get-started)
 1. [Install Emby for Kodi](Home#install-emby-for-kodi)
-1. [Install Kodi companion](kodi-companion) (optional)
-1. Benefit!
+1. [Install Kodi companion](kodi-companion) (recommended)
+1. [Install Embuary skin](https://emby.media/community/index.php?/topic/49724-support-thread-embuary-a-emby-kodi-skin/page-1#entry473948) by [Sualfred](https://github.com/sualfred) (recommended)
+1. Enjoy!
 ___
 ## Get started
 **What you need**
