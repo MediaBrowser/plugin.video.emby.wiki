@@ -185,7 +185,7 @@ Check if there's a new patch available for Emby for Kodi.
 Do not enable unless you know what you are doing. Only for testing purposes. Restart the Emby for Kodi service after enabling to apply bleeding edge patches.
 
 **Backup folder**  
-Backup your Emby for Kodi setup. This includes your database files and your addon_data files. For more information, see [Create and restore from backup](Create-and-restore-from-backup#) 
+Backup your Emby for Kodi setup. This includes your database files and your addon_data files. For more information, see [Create and restore from backup](Create-and-restore-from-backup) 
 
 <div align="right">
     <b><a href="#">↥ back to top</a></b>
