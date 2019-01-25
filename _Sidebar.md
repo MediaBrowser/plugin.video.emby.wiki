@@ -13,5 +13,5 @@
 * [Add or remove users from session](add-user-to-emby-session)
 
 ### Troubleshooting
-* [How to report an issue](how-to-report-an-issue)
+* [Report an issue](how-to-report-an-issue)
 * [FAQ](faq)
