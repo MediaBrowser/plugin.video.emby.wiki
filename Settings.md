@@ -158,7 +158,7 @@ Retrieve people information, this will make dynamic listings load slower.
 ___
 ### Advanced
 **Log level**  
-Turn on logging for troubleshooting. Having this set to debug may slow down the add-on. Refer to <a href="http://emby.media/community/index.php?/topic/17599-how-to-report-a-problem/" target="_blank">How to report a problem</a>
+Turn on logging for troubleshooting. This should be set to info, unless you are troubleshooting. Having this set to debug may slow down the add-on. Refer to [How to report an issue](how-to-report-an-issue)
 
 **Mask sensitive information in log**  
 Hide server address and tokens in the add-on logging. This has no effect on Kodi's internal logging system.
