@@ -34,6 +34,19 @@ ___
     * **Sideload**: You can add http://kodi.emby.media as a Kodi source and install the repo directly in Kodi. Find out more [**here**](Emby-Repository)!
 * Your Emby server up and running with your media libraries already established under your server dashboard > Library.
 
+### Supported
+
+- Library types available to sync:
+  + Movies and sets
+  + TV shows
+  + Music videos
+  + Music
+- Library available as dynamic listing:
+  + Simple Live TV presentation
+  + Home Videos & photos
+  + Playlists
+
+
 **Important notes**
 - To achieve direct play, you will need to ensure your Emby library paths point to network paths (e.g: "\\\\server\Media\Movies"). See the [Emby wiki](https://github.com/MediaBrowser/Wiki/wiki/Path%20Substitution) for additional information.
 - **The addon is not (and will not be) compatible with the MySQL database replacement in Kodi.** In fact, Emby takes over the point of having a MySQL database because it acts as a "man in the middle" for your entire media library.
