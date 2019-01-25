@@ -6,7 +6,7 @@ The Emby community is here to help you. The best way to get help is to **start a
 * **A description of the problem you are experiencing.**  
 _"it didn't work" or "it crashed" doesn't tell us much._ What exactly happened? If a message was displayed on screen, what was it? Screenshots are helpful in some cases.
 * **A log file from the time the issue occured.**  
-Only the [Emby add-on logging](Settings#advanced) is required.
+Only the [Emby add-on logging](Settings#advanced) set to Info is required.
 
 ### Important: ***Disable Kodi debug unless specifically requested***.
 
