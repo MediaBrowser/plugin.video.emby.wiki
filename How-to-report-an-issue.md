@@ -2,7 +2,7 @@
 
 The Emby community is here to help you. The best way to get help is to **start a new topic** with a **meaninful title** and provide the following information on the [**Emby forums**](https://emby.media/community/index.php?/forum/99-kodi/):
 
-* **The version number of the Emby add-on and the Kodi version you are using if you don't provide a log.**
+* **The version of the Emby add-on and Kodi you are using**
 * **A description of the problem you are experiencing.**  
 _"it didn't work" or "it crashed" doesn't tell us much._ What exactly happened? If a message was displayed on screen, what was it? Screenshots are helpful in some cases.
 * **A log file from the time the issue occured.**  
