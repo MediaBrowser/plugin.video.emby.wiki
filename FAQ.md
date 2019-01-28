@@ -1,9 +1,9 @@
 ## Frequently Asked Questions
 ___
-**My pictures do not display correctly?**  
+#### My pictures do not display correctly?
 Access your pictures via picture add-ons > Emby for Kodi.
 
-**I upgraded from Krypton to Leia and now playback doesn't work?**  
+#### I upgraded from Krypton to Leia and now playback doesn't work?
 There was a change to the path system for add-on playback mode in Leia. Please reset your local database and playback will work again. 
 
 ## Native playback mode, steps to locate files.
