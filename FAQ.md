@@ -26,7 +26,8 @@ With add-on playback mode, playback works out of the box. Emby can provide the f
 2. Select add-on playback during the setup.
 3. Optional: Troubleshoot true direct play, in the add-on settings > playback > Disable Force HTTP.
 
-Since the path is retrieved right before playback starts, you can try different things to achieve direct play without needing to reset your database. Once you find a working solution to achieve true direct play (look at the Kodi logs to confirm), you can switch back to native playback mode (reset your local database again) and Kodi should be able to locate your files.
+Since the path is retrieved right before playback starts, you can try different things to achieve direct play without needing to reset your database.  
+Once you find a working solution to achieve true direct play (look at the Kodi logs to confirm), you can switch back to native playback mode (reset your local database again) and Kodi should be able to locate your files.
 
 ### Tips that can help.
 * **Server name or IP address**  
