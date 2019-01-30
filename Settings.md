@@ -69,7 +69,7 @@ Decrease the quality of the artwork retrieved from Emby. Useful if you are short
 If the add-on should sync empty shows.
 
 **Sync Rotten Tomatoes ratings**  
-Requires the OMDb server plugin and OMDb enabled as a metadata provider for your movies library. The ratings are retrieve from Emby. This replaces the user ratings in Kodi.
+Requires the OMDb server plugin and OMDb enabled as a metadata provider for your movies library. The ratings are retrieved from Emby. This replaces the user ratings in Kodi.
 
 <div align="right">
     <b><a href="#">↥ back to top</a></b>
