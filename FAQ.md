@@ -4,7 +4,10 @@ ___
 Access your pictures via picture add-ons > Emby for Kodi.
 
 #### I upgraded from Krypton to Leia and now playback doesn't work?
-There was a change to the path system for add-on playback mode in Leia. Please reset your local database and playback will work again. 
+There was a change to the path system for add-on playback mode in Leia. Please reset your local database and playback will work again.
+
+### Enable the web server to cache artwork. What does it mean?
+Under Kodi settings > service > control > Allow remote control via HTTP. You may need to switch the port to a random one to enable the web server.
 
 ## Native playback mode, steps to locate files.
 **I selected native playback mode. Now Kodi says it cannot locate my files?**  
