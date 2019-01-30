@@ -31,7 +31,7 @@ ___
 
 * Currently supports Kodi Krypton, Leia
 * The Emby repository (stable, beta or both) which you can obtain with one of the following methods  
-    * **Install from zip**: [**Stable**](http://kodi.emby.media/repository.emby.kodi-1.0.3.zip) or [**Beta**](http://kodi.emby.media/repository.beta.emby.kodi-1.0.6.zip)
+    * **Install from zip**: [**Stable**](http://kodi.emby.media/repository.emby.kodi-1.0.4.zip) or [**Beta**](http://kodi.emby.media/repository.beta.emby.kodi-1.0.6.zip)
     * **Sideload**: You can add http://kodi.emby.media as a Kodi source and install the repo directly in Kodi. Find out more [**here**](Emby-Repository)!
 * Your Emby server up and running with your media libraries already established under your server dashboard > Library.
 
