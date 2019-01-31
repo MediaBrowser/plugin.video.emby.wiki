@@ -1,5 +1,8 @@
 ## Frequently Asked Questions
 ___
+#### When I start Kodi, I do not see the latest updates?  
+Make sure you have the [Kodi companion](kodi-companion) server plugin installed. If not, you can update the libraries via opening or launching Emby for Kodi > Manage libraries > Update libraries.
+
 #### My pictures do not display correctly?
 Access your pictures via picture add-ons > Emby for Kodi.
 
