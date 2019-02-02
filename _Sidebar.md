@@ -11,6 +11,7 @@
 * [Actions](Actions)
 * [Parental control](parental-control)
 * [Add or remove users from session](add-user-to-emby-session)
+* [Tips](tips)
 
 ### Troubleshooting
 * [Report an issue](how-to-report-an-issue)
