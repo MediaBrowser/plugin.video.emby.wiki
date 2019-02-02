@@ -28,8 +28,6 @@ There was a change to the path system for add-on playback mode in Leia. Please r
 Under Kodi settings > service > control > Allow remote control via HTTP > Enable. You may need to switch the port to a random one to enable the web server.
 
 ## Native playback mode, steps to locate files.
-**I selected native playback mode. Now Kodi says it cannot locate my files?**  
-Ensure Kodi can access your Emby defined libraries. 
 
 ### Try this first.
 Under Kodi settings > file manager > Add source > Browse > Add network location.  
