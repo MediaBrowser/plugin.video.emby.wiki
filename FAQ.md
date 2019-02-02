@@ -1,15 +1,30 @@
 ## Frequently Asked Questions
+
+*  [I can't see the latest update for Emby for Kodi?](FAQ#i-cant-see-the-latest-update-for-emby-for-kodi)
+*  [When Kodi starts, I do not see the **latest content** updates?](FAQ#when-kodi-starts-i-do-not-see-the-latest-content-updates)
+*  [My pictures do not display correctly?](FAQ#my-pictures-do-not-display-correctly)
+*  [I upgraded from **Krypton to Leia** and now playback doesn't work?](FAQ#i-upgraded-from-krypton-to-leia-and-now-playback-doesnt-work)
+*  [Enable the web server to cache artwork. What does it mean?](FAQ#enable-the-web-server-to-cache-artwork-what-does-it-mean)
+* [**Native playback mode**, steps to locate files.](FAQ#native-playback-mode-steps-to-locate-files)
 ___
-#### When I start Kodi, I do not see the latest updates?  
+### I can't see the latest update for Emby for Kodi?
+**Try this first.**  
+Kodi add-ons > open the sidebar > Check for updates. I don't recommend updating straight from the add-on's information dialog, it is not reliable.
+
+![](https://i.imgur.com/Fg8Ptb9.png)  
+**If it fails.**  
+Ensure you are on the latest version of the [Emby repository](http://kodi.emby.media/) (stable or beta). Repeat the step above.
+
+### When Kodi starts, I do not see the latest content updates?  
 Make sure you have the [Kodi companion](kodi-companion) server plugin installed. If not, you can update the libraries via opening or launching Emby for Kodi > Manage libraries > Update libraries.
 
-#### My pictures do not display correctly?
+### My pictures do not display correctly?
 Access your pictures via picture add-ons > Emby for Kodi.
 
-#### I upgraded from Krypton to Leia and now playback doesn't work?
+### I upgraded from Krypton to Leia and now playback doesn't work?
 There was a change to the path system for add-on playback mode in Leia. Please reset your local database and playback will work again.
 
-#### Enable the web server to cache artwork. What does it mean?
+### Enable the web server to cache artwork. What does it mean?
 Under Kodi settings > service > control > Allow remote control via HTTP > Enable. You may need to switch the port to a random one to enable the web server.
 
 ## Native playback mode, steps to locate files.
