@@ -1,3 +1,11 @@
+
+[![EmbyKodi_Banner](https://i.imgur.com/hx4cx41.png)](https://emby.media/community/index.php?/forum/99-kodi/)
+
+[![Wiki](https://img.shields.io/badge/get%20started-wiki-brightgreen.svg)](https://github.com/MediaBrowser/plugin.video.emby/wiki) 
+[![Forums](https://img.shields.io/badge/report%20issues-forums-3960C1.svg)](https://emby.media/community/index.php?/forum/99-kodi/)
+[![Donate](https://img.shields.io/badge/donate-kofi-blue.svg)](https://ko-fi.com/A5354BI)
+[![Emby](https://img.shields.io/badge/server-emby-52b54b.svg)](https://emby.media/)
+___
 This feature allows you to add additional users to your viewing session. This means any users added will share the playstate of any item being watched. This can be useful when there's more than one Emby user from the same server watching the same content on the same device. If you pause the item, the resume point will be created for every users and so on.
  
 **Access the option:**
