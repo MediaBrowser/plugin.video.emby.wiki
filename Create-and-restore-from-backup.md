@@ -40,5 +40,5 @@ Exit Kodi. Copy the content of your backup folder into the Kodi "userdata/%profi
 ## After applying the restore
 
 1. Restart Kodi.
-2. Launch a manual sync. This will bring the database up-to-date with your Emby server.
-3. *Optional* / Cache your artwork by launching Emby add-on > cache artwork. This will force all the artwork contained in the database to be cached to Kodi for a better interface experience. The process can take some time depending on the size of the library.
+2. Update your libraries via launching Emby for Kodi > Manage libraries. This will bring the database up-to-date with your Emby server.
+3. [unavailable at this time] *Optional* / Cache your artwork by launching Emby add-on > cache artwork. This will force all the artwork contained in the database to be cached to Kodi for a better interface experience. The process can take some time depending on the size of the library.
