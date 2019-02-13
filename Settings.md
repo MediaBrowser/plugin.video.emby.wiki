@@ -87,6 +87,9 @@ ___
 ### Playback
 *For add-on playback only*
 
+**Loading video splash**  
+This is the loading video you see right before playback. You can change it.
+
 **Enable cinema mode**  
 This enables playback of trailers before the main content. You can find more information in your server dashboard > Playback > Cinema Mode.  
 * ***Ask to play trailer***  
