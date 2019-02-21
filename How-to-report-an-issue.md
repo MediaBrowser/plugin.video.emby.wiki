@@ -10,7 +10,7 @@ ___
 
 The Emby community is here to help you. The best way to get help is to **start a new topic** with a **meaninful title** and provide the following information on the [**Emby forums**](https://emby.media/community/index.php?/forum/99-kodi/):
 
-* **The version of the Emby add-on and Kodi you are using**
+* **The version of the Emby add-on, Emby server and Kodi you are using**
 * **A description of the problem you are experiencing.**  
 _"it didn't work" or "it crashed" doesn't tell us much._ What exactly happened? If a message was displayed on screen, what was it? Screenshots are helpful in some cases.
 * **A log file from the time the issue occured.**  
@@ -30,7 +30,7 @@ Upload using the [Kodi Logfile Uploader](http://forum.kodi.tv/showthread.php?tid
  
 **Install and configure the add-on**  
 1. Navigate to Add-ons > Get Add-ons > Program Add-ons > Kodi Logfile Uploader
-2. Select Kodi Logfile Uploade and click "Install".
+2. Select Kodi Logfile Uploader and click "Install".
  
 **Upload your log**
 1. From the Home menu, locate Programs.
