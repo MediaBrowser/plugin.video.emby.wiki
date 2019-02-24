@@ -90,6 +90,9 @@ ___
 **Loading video splash**  
 This is the loading video you see right before playback. You can change it.
 
+**Delay playback (in seconds, default: 0)**  
+This controls how long to wait before playback starts, after the loading video splash. This is useful if you have auto framerate switching enabled. Sometimes playback happens too quickly for Kodi, you can delay it with this setting.
+
 **Enable cinema mode**  
 This enables playback of trailers before the main content. You can find more information in your server dashboard > Playback > Cinema Mode.  
 * ***Ask to play trailer***  
