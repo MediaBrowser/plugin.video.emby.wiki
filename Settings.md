@@ -65,7 +65,7 @@ The amount of content retrieved at once, in a single connection.
 The number of connections to the server to retrieve content.
 
 **Enable artwork caching**  
-This makes artwork display faster without having to wait for Kodi to cache artwork as you navigate your content. The web server (Kodi settings > service settings > control > Enable remote control via HTTP) needs to be enabled.
+This makes artwork display faster without having to wait for Kodi to cache artwork as you navigate your content. The [web server](FAQ#enable-the-web-server-to-cache-artwork-what-does-it-mean) needs to be enabled.
 
 **Enable enhanced artwork**  
 This currently only applies for Cover Art. If you have the server plugin, control if the add-on should apply Cover Art.
