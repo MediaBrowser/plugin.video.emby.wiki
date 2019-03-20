@@ -88,7 +88,7 @@ ___
 *For add-on playback only*
 
 **Simple play**  
-This settings exists to make playback compatible with external players. It makes playback resolved to a single item to play, ignoring cinema mode and additional parts.
+This setting makes playback resolved to a single item to play, ignoring cinema mode and additional parts. This allows compatibility with external players.
 
 **Enable cinema mode**  
 This enables playback of trailers before the main content. You can find more information in your server dashboard > Playback > Cinema Mode.  
