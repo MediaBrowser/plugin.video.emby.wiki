@@ -29,7 +29,7 @@ ___
 * The Emby repository (stable, beta or both) which you can obtain with one of the following methods  
     * | **Stable**    | **Beta**      |
       |:-------------:|:-------------:|
-      | [![](https://img.shields.io/badge/repo-stable-blue.svg)](http://kodi.emby.media/repository.emby.kodi-1.0.4.zip)       | [![](https://img.shields.io/badge/repo-beta-brightgreen.svg)](http://kodi.emby.media/repository.beta.emby.kodi-1.0.6.zip)   |
+      | [![](https://img.shields.io/badge/repo-stable-blue.svg)](http://kodi.emby.media/repository.emby.kodi-1.0.5.zip)       | [![](https://img.shields.io/badge/repo-beta-brightgreen.svg)](http://kodi.emby.media/repository.beta.emby.kodi-1.0.7.zip)   |
     * **Sideload**: You can add http://kodi.emby.media as a Kodi source and install the repo directly in Kodi. Find out more [**here**](Emby-Repository)!
 * Your Emby server up and running with your media libraries already established under your server dashboard > Library.
 
