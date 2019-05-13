@@ -100,7 +100,7 @@ Play the file over HTTP, which is provided to Kodi by Emby. Useful if you have p
 * ***Force transcode***  
 Always transcode your content regardless of the bitrate.
 
-**Transcode H265/HEVC, Hi10p**  
+**Transcode H265/HEVC, 10-bit**  
 Force transcode content that applies.
 
 **Enable external subtitles**  
