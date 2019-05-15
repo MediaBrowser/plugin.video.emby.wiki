@@ -40,7 +40,7 @@ ___
 ### Sync
 **Enable Kodi companion**  
 The add-on uses the server plugin Kodi companion to retrieve the latest content updates since Kodi was last online.  
-* ***Enable notification if update count is greater than***  
+* ***Ask to proceed with the sync if update count is greater than***  
 This will alert you if the startup sync has a lot of updates. Adjust the number to control when it will prompt you.  
 
 **Enable sync during playback**  
