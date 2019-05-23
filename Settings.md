@@ -141,7 +141,10 @@ Display the option to delete content.
    * **Skip the delete confirmation** (Use at your own risk)
 
 **Permanent users**  
-Add additional users to the Emby session. The watched status of content playing will be shared with all additional users. Follow this format for multiple users: "Username1,Username2" (no space between usernames, separated by a comma)
+Add additional users to the Emby session. The watched status of content playing will be shared with all additional users. Follow this format for multiple users: "Username1,Username2" (no space between usernames, separated by a comma)  
+
+**Display hidden users in selection**  
+When adding additional users to the Emby session, display or hide hidden users from the selection.
 
 **Enable welcome, server offline, server restart messages**  
 Display appropriate notifications.
@@ -196,7 +199,10 @@ Restart the Emby for Kodi service. This will rerun all startup events without ex
 Delay the add-on from loading for x seconds. This is useful to give time for your server to wake up.
 
 **Check for updates**  
-Check if there's a new patch available for Emby for Kodi.
+Check if there's a new patch available for Emby for Kodi.  
+
+**Reset patch update**  
+This displays the current patch number. In case something goes wrong after applying a new patch, this will delete the current patch content and re-download it.
 
 **Developer mode**  
 Do not enable unless you know what you are doing. Only for testing purposes. Restart the Emby for Kodi service after enabling to apply bleeding edge patches.
