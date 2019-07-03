@@ -15,7 +15,10 @@ The Kodi companion is an **Emby server plugin** that communicates a list of your
 ### Download and installation
 Emby for Kodi will use the Kodi companion server plugin when it has been installed. Ensure the setting is also enabled in the Emby for Kodi add-on settings > sync.
 
+Plugin version 2.1.2.0 and higher:
+It will now only record removed items. The server has implemented functions that replaces most of the functionality of the server plugin.
+
 1. Access your Emby server dashboard. On the left you'll find Plugins.
 2. Click catalog > Find the General section
 3. Install Kodi companion
-4. Adjust the server plugin settings from the Plugins page, but default settings should work well for most.
+4. **For plugin version 2.1.0 and lower**: Adjust the server plugin settings from the Plugins page, but default settings should work well for most.
