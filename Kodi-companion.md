@@ -12,11 +12,11 @@ ___
 ### What is the Kodi companion?
 The Kodi companion is an **Emby server plugin** that communicates a list of your recently changed content to Emby for Kodi. This replaces the need to update your libraries locally to get the latest updates and helps speed up the startup process greatly.
 
+#### Plugin version 2.1.2.0 and higher:
+It will now only record removed items. The server has implemented functions that replaces most of the functionality of the server plugin.
+
 ### Download and installation
 Emby for Kodi will use the Kodi companion server plugin when it has been installed. Ensure the setting is also enabled in the Emby for Kodi add-on settings > sync.
-
-Plugin version 2.1.2.0 and higher:
-It will now only record removed items. The server has implemented functions that replaces most of the functionality of the server plugin.
 
 1. Access your Emby server dashboard. On the left you'll find Plugins.
 2. Click catalog > Find the General section
