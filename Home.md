@@ -31,7 +31,7 @@ ___
       |:-------------:|:-------------:|
       | [![](https://img.shields.io/badge/repo-1.0.5-blue.svg)](http://kodi.emby.media/repository.emby.kodi-1.0.5.zip)       | [![](https://img.shields.io/badge/repo-1.0.8-brightgreen.svg)](http://kodi.emby.media/repository.beta.emby.kodi-1.0.8.zip)   |
     * **Sideload**: You can add http://kodi.emby.media as a Kodi source and install the repo directly in Kodi. Find out more [**here**](Emby-Repository)!
-* Your Emby server up and running with your media libraries already established under your server dashboard > Library.
+* [Your Emby server](https://emby.media/) up and running with your media libraries already established under your server dashboard > Library.
 
 ### Supported
 
