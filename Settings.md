@@ -107,7 +107,13 @@ Always transcode your content regardless of the bitrate.
 Force transcode H265/HEVC content.  
 
 **Transcode 10-bit (H264 and H265/HEVC)**  
-Force transcode high10 or main10 content.
+Force transcode high10 or main10 content.  
+
+**Transcode Divx/Xvid**  
+Force transcode msmpeg4v3 or mpeg4 content.  
+
+**Transcode Dvd**  
+Force transcode mpeg2 content.
 
 **Play remote urls using Emby**  
 If your server returns a remote url to be played, this will force it to direct stream or transcode.
