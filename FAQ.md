@@ -10,7 +10,6 @@ ___
 
 *  [I can't see the latest update for Emby for Kodi?](FAQ#i-cant-see-the-latest-update-for-emby-for-kodi)
 *  [When Kodi starts, I do not see the **latest content** updates?](FAQ#when-kodi-starts-i-do-not-see-the-latest-content-updates)
-*  [My pictures do not display correctly?](FAQ#my-pictures-do-not-display-correctly)
 *  [I upgraded from **Krypton to Leia** and now playback doesn't work?](FAQ#i-upgraded-from-krypton-to-leia-and-now-playback-doesnt-work)
 *  [Enable the web server to cache artwork. What does it mean?](FAQ#enable-the-web-server-to-cache-artwork-what-does-it-mean)
 * [**Native playback mode**, steps to locate files.](FAQ#native-playback-mode-steps-to-locate-files)
@@ -25,9 +24,6 @@ Ensure you are on the latest version of the [Emby repository](http://kodi.emby.m
 
 ### When Kodi starts, I do not see the latest content updates?  
 Make sure you have the [Kodi companion](kodi-companion) server plugin installed. If not, you can update the libraries via opening or launching Emby for Kodi > Manage libraries > Update libraries.
-
-### My pictures do not display correctly?
-Access your pictures via picture add-ons > Emby for Kodi.
 
 ### I upgraded from Krypton to Leia and now playback doesn't work?
 There was a change to the path system for add-on playback mode in Leia. Please reset your local database and playback will work again.
