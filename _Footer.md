@@ -1,1 +1,1 @@
-Devs: angelblue05, sualfred
+Devs: quickmic, angelblue05, sualfred
