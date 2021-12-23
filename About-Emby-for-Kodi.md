@@ -9,7 +9,6 @@ ___
 
 This project is open source and completely free. Pull requests are super appreciated.  
 
-Maintained by: [angelblue05](https://github.com/angelblue05).  
-[Donate](http://ko-fi.com/A5354BI) to support this project. Thank you!
+Maintained by: [quickmic](https://github.com/quickmic).  
 
 _Emby for Kodi has no affiliation with Emby products._
